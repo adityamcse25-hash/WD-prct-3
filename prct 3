@@ -1,0 +1,38 @@
+<html>
+<head>
+<title> Practice no 3 </title>
+</head>
+
+<body bgcolor="orange">
+
+<h1> Aditya Mahadule </h1>
+<h2> CS25065 </h2>
+
+<header>
+
+<ol type="1">
+<li> Monk who sold his ferrari </li>
+<li> Harry Potter </li>
+<li> The atoms </li>
+</ol>
+
+<ul type="square">
+<li> XYZ </li>
+<li> ABC </li>
+<li> RST </li>
+</ul>
+
+<dl>
+<dt> Web designing </dt>
+<dd> P-3 </dd>
+<dd> CS25065 </dd>
+</dl>
+
+<img src="C:\Users\ADITYA\OneDrive\Desktop\harry potter" width="300px" height="300px">
+
+<a hrct="https://www.google.com"> google search </a>
+
+</header>
+
+</body>
+</html>
